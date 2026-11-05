@@ -18,7 +18,7 @@ export default function BuildsPage() {
     <PageLayout title="Builds">
       <PageIntro
         title="Builds"
-        lines={['I learned to build', 'before I learned to ask why.', 'Now I build to ask.']}
+        lines={['I learned to build,', 'then learned to ask why,', 'now I build to ask.']}
         gloss={[{ word: 'Ngwa', meaning: 'tool', note: 'a thing made to be used' }]}
       />
 

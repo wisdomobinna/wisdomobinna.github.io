@@ -9,7 +9,8 @@ export default function WritingPage() {
     <PageLayout title="Writing">
       <PageIntro
         title="Writing"
-        lines={['Before I studied systems,', 'I reported on them.']}
+        // lines={['Before I studied systems,', 'I reported on them.']}
+        lines={[]}
         gloss={[{ word: 'Ederede', meaning: 'writing', note: 'what stays after the voice is gone' }]}
       />
 

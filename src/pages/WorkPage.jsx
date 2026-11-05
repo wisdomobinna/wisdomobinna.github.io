@@ -51,6 +51,7 @@ export default function WorkPage() {
           </div>
         </section>
 
+        {/*
         <section id="threads" className="section">
           <SectionHead label="Research" title="Three threads" />
           <ol className="threads">
@@ -75,6 +76,7 @@ export default function WorkPage() {
             ))}
           </ol>
         </section>
+        */}
 
         {/*
         <section id="publications" className="section">
@@ -98,6 +100,7 @@ export default function WorkPage() {
         </section>
         */}
 
+        {/*
         <section id="news" className="section">
           <SectionHead label="Lately" title="News &amp; attending" />
           {upcoming.length > 0 && (
@@ -123,6 +126,7 @@ export default function WorkPage() {
             wko7 [at] georgetown [dot] edu
           </p>
         </section>
+        */}
       </div>
     </PageLayout>
   );
