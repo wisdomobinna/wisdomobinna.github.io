@@ -7,7 +7,7 @@ export const siteConfig = {
 export const author = {
   name: 'Wisdom Obinna',
   avatar: '/images/profile.png',
-  bio: 'PhD Student<br>Georgetown University',
+  bio: 'Georgetown University',
   location: 'Washington, DC',
   employer: 'Georgetown University',
   email: 'wko7@georgetown.edu',

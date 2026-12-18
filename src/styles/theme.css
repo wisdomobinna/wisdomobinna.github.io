@@ -1608,3 +1608,20 @@ button {
     padding: 12px 0;
   }
 }
+
+/* Social icons sit under the name and affiliation. */
+.sidebar .profile-photo {
+  margin-bottom: 20px;
+}
+
+.sidebar .affiliation {
+  margin-bottom: 8px;
+}
+
+.sidebar .social-links {
+  margin: 0 0 4px;
+}
+
+.sidebar .name {
+  margin-bottom: 10px;
+}

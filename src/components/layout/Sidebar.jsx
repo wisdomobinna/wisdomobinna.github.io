@@ -38,26 +38,22 @@ export default function Sidebar() {
       <div className="sidebar-content">
         <div className="profile-photo">
           {author.avatar && <img src={author.avatar} alt={author.name} />}
-          <div className="social-links">
-            {author.links.map((link) => (
-              <a
-                key={link.url}
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={link.label}
-                title={link.label}
-              >
-                <i className={link.icon} />
-              </a>
-            ))}
-          </div>
         </div>
         <h1 className="name">{author.name}</h1>
-        <p
-          className="affiliation"
-          dangerouslySetInnerHTML={{ __html: author.bio }}
-        />
+        <div className="social-links">
+          {author.links.map((link) => (
+            <a
+              key={link.url}
+              href={link.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={link.label}
+              title={link.label}
+            >
+              <i className={link.icon} />
+            </a>
+          ))}
+        </div>
 
         {mainNav.length > 0 && (
           <>

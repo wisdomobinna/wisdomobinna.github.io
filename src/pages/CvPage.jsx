@@ -146,7 +146,7 @@ export default function CvPage() {
           <li>
             <strong>Research Lead</strong>,{' '}
             <a href="https://aiart.georgetown.domains" target="_blank" rel="noopener noreferrer">
-              Generative Models in Art
+              Generative AI in Art
             </a>
             , Washington, DC (Sept 2024 - Sept 2025)
             <br />
@@ -211,8 +211,7 @@ export default function CvPage() {
             reliability).
           </li>
           <li>
-            <strong>Graduate Research Assistant</strong>, Learning and Teaching
-            Experiences Lab, Sheffield, UK (Jan - July 2023)
+            <strong>Graduate Research Assistant</strong>, University of Sheffield, UK (Jan - July 2023)
             <br />
             <em>Advisors:</em> Dr. Bina Ogbebor, Dr. Ilya Yablokov
             <br />
