@@ -3,7 +3,7 @@ import PageLayout from '../components/layout/PageLayout';
 export default function CvPage() {
   return (
     <PageLayout title="CV">
-      <section className="section">
+      <section className="section cv">
         <h2 className="section-title">CV</h2>
         <p>
           3700 O St NW, Washington, DC 20057 &bull; wko7@georgetown.edu &bull;{' '}
@@ -11,8 +11,8 @@ export default function CvPage() {
             LinkedIn
           </a>{' '}
           &bull;{' '}
-          <a href="https://twitter.com/wisdomKobinna" target="_blank" rel="noopener noreferrer">
-            X
+          <a href="https://github.com/wisdomobinna" target="_blank" rel="noopener noreferrer">
+            GitHub
           </a>{' '}
           &bull;{' '}
           <a href="https://wisdomobinna.github.io" target="_blank" rel="noopener noreferrer">
@@ -51,30 +51,86 @@ export default function CvPage() {
 
         <hr />
 
-        <h3>Core Competences</h3>
+        <h3>Publications</h3>
+        <h4>Peer reviewed</h4>
         <ul>
           <li>
-            <strong>Research Methods &amp; Data Analysis:</strong> Quantitative
-            and qualitative research methodologies, survey design and
-            implementation, interview data collection and analysis, Python
-            (NumPy, Pandas, SciPy, statsmodels, scikit-learn), R (dplyr), SQL,
-            NVivo, SPSS
+            <strong>Obinna, W.</strong>, Wang, J., Lima, G., Duncan, C., Redmiles,
+            E., Garcia, K., &amp; Sangastiano, T.-L. What Is the Value of AI Art?
+            Evidence from a Juried Exhibition.{' '}
+            <em>ACM Conference on Creativity &amp; Cognition (C&amp;C), 2026.</em>
           </li>
           <li>
-            <strong>Human-Computer Interaction &amp; UX:</strong> User-centered
-            design principles, human factors analysis, accessibility compliance
-            (WCAG guidelines), usability testing, interface design and
-            evaluation
+            Cre&#539;u, A.-M., Kireev, K., Abdalla, A., <strong>Obinna, W.</strong>,
+            Meier, R., Bargal, S.A., Redmiles, E.M., &amp; Troncoso, C. Evaluating
+            Concept Filtering Defenses against Child Sexual Abuse Material
+            Generation by Text-to-Image Models.{' '}
+            <em>IEEE Symposium on Security and Privacy (S&amp;P), 2026</em>, pp.
+            290&ndash;309.{' '}
+            <a href="https://arxiv.org/abs/2512.05707" target="_blank" rel="noopener noreferrer">
+              arXiv
+            </a>
           </li>
           <li>
-            <strong>Communication &amp; Presentation:</strong> Technical
-            writing, research paper preparation, policy brief development,
-            public presentation, workshop facilitation, stakeholder engagement
+            <strong>Obinna, W.</strong>, Barlage, K., Alt, F., &amp; Berger, H.I.
+            I See DNS People: DNS Resolver Security, Through Operator
+            Perspectives and Practices.{' '}
+            <em>Twenty-Second Symposium on Usable Privacy and Security (SOUPS
+            2026)</em>, pp. 275&ndash;292.
           </li>
           <li>
-            <strong>Literature Review &amp; Synthesis:</strong> Systematic
-            literature searches, research synthesis, framework mapping, public
-            comment organization and analysis
+            <strong>Obinna, W.</strong>, Mayahi, S., Kaplun, D. I., Mokryn, O.,
+            Malkin, N., &amp; Berger, H. User Experiences and Expectations with LLM Refusals.{' '}
+            <em>ACM Conference on Human Factors in Computing Systems (CHI 2027),
+            to appear.</em>
+          </li>
+        </ul>
+        <h4>Under review</h4>
+        <ul>
+          <li>
+            <strong>Obinna, W.</strong>, Lima, G., Wang, H., Garcia, K.,
+            Sangastiano, T.-L., &amp; Redmiles, E. What an AI Label Leaves Out:
+            How Disclosure of Human Contribution Shapes Perceived Value of AI
+            Art.{' '}
+            <em>ACM Conference on Fairness, Accountability, and Transparency
+            (FAccT 2027), under review.</em>
+          </li>
+          <li>
+            Cintaqia, P., <strong>Obinna, W.</strong>, Kumar, D., Qin, L., &amp;
+            McDonald, A. &ldquo;We Tried Our Best to Hide Any Privacy
+            Problems&rdquo;: Navigating the Challenges of Using Nude Data in
+            Research.{' '}
+            <em>ACM Conference on Fairness, Accountability, and Transparency
+            (FAccT 2027), under review.</em>
+          </li>
+        </ul>
+        <h4>Technical &amp; policy reports</h4>
+        <ul>
+          <li>
+            Smith, H., <strong>Obinna, W.</strong>, Reineking, B., Mian, K., &amp;
+            Jamous, J. From Chalkboards to Algorithms: EdTech Readiness for the
+            Colorado AI Act.{' '}
+            <em>Technology Impact Lab, Institute for Technology Law &amp; Policy,
+            Georgetown Law</em>, May 2025.{' '}
+            <a
+              href="https://www.law.georgetown.edu/tech-institute/wp-content/uploads/sites/42/2025/08/AI-in-Colorado-EdTech-Full-Report.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              PDF
+            </a>
+          </li>
+          <li>
+            <strong>Obinna, W.</strong> Code, Power, and Responsibility.{' '}
+            <em>FASPE 2025 Journal, Fellowships at Auschwitz for the Study of
+            Professional Ethics</em>, 2025.{' '}
+            <a
+              href="https://www.faspe-ethics.org/2025-journal-wisdom-obinna/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Online
+            </a>
           </li>
         </ul>
 
@@ -83,67 +139,203 @@ export default function CvPage() {
         <h3>Research Experience</h3>
         <ul>
           <li>
-            <strong>Research Lead</strong>, Generative Models in Art, Washington,
-            DC (Sept 2024 - ongoing)
+            <strong>Research Lead</strong>,{' '}
+            <a href="https://aiart.georgetown.domains" target="_blank" rel="noopener noreferrer">
+              Generative Models in Art
+            </a>
+            , Washington, DC (Sept 2024 - Sept 2025)
             <br />
             <em>Advisors:</em> Elissa Redmiles, Kristelia Garcia, Toni-Lee
             Sangastiano
             <br />
-            Designed and deployed an interactive generative AI system for a
-            juried art competition, instrumented to capture iterative creation
-            behavior, decision timestamps, prompt revisions, and
-            authorship-attribution data throughout the creative process.
-            Developed and administered structured creator and evaluator surveys
-            examining perceived authorship, creative contribution, copyright
-            ownership, and desired legal protections; coordinated a multi-stage
-            evaluation involving 115 peer jurors and five expert judges to
-            assess submissions and select 12 featured works. Presented findings
-            at Lauinger Library (Apr 2025) and the Center for Democracy &amp;
-            Technology&rsquo;s Tech Prom at The LINE DC (Oct 2025), contributing
-            evidence relevant to U.S. Copyright Office policy discussions.
+            Designed and deployed an interactive generative AI system for
+            creative image generation, instrumented to capture prompt revisions,
+            iterative creation behavior, decision timestamps, and human-AI
+            authorship signals. Designed a multi-stage experimental study
+            combining behavioral interaction data, surveys, and evaluations from
+            110 peer and expert jurors, and modeled how levels of human
+            intervention relate to perceived creative contribution, authorship,
+            and ownership. Presented at Lauinger Library (April 2025) and
+            CDT&rsquo;s Tech Prom (October 2025).
           </li>
           <li>
-            <strong>Research Group Member</strong>, Center for AI and Digital
-            Policy, Washington, DC (Jan - Apr 2025)
+            <strong>Researcher</strong>, AI Safety Evaluation of Text-to-Image
+            Models, Washington, DC (2025)
             <br />
-            <em>Advisor:</em> Melodena Stephens (Professor, Innovation
-            Management, Mohammed Bin Rashid School of Government, Dubai)
+            <em>Collaborators:</em> Elissa Redmiles, Carmela Troncoso, Ana-Maria
+            Cre&#539;u, Klim Kireev
             <br />
-            Conducted policy research on responsible AI governance and
-            regulatory frameworks across jurisdictions; drafted policy briefs
-            and comparative analyses of national AI strategies.
+            Designed image evaluation pipelines and model experiments to assess
+            concept-filtering defenses in Stable Diffusion models; contributed to
+            benchmarking 20+ automated detection methods across CC3M and
+            LAION-Face; characterized safety&ndash;utility trade-offs of filtered
+            and unfiltered models.
+          </li>
+          <li>
+            <strong>Research Lead</strong>, User Experiences with LLM Refusals,
+            Washington, DC (2026)
+            <br />
+            <em>Collaborators:</em> Osnat Mokryn, Nathan Malkin, Harel Berger
+            <br />
+            Conducted semi-structured interviews with 32 users across 3
+            countries on how they experience refusals from large vision-language
+            models; found that political and geographical context shaped both
+            what users expected models to refuse and how they experienced
+            refusals.
+          </li>
+          <li>
+            <strong>Research Lead</strong>, DNS Resolver Security Practices,
+            Washington, DC (2026)
+            <br />
+            <em>Collaborators:</em> Harel Berger, Florian Alt, Katharina Barlage
+            <br />
+            Interviewed 24 DNS security practitioners across 23 organizations in
+            14 countries; identified a perception-to-reality gap in DNSSEC
+            adoption and translated findings into recommendations for tool
+            developers.
+          </li>
+          <li>
+            <strong>Student Researcher</strong>, Technology Impact Lab,
+            Georgetown Law, Washington, DC (Jan - May 2025)
+            <br />
+            Audited AI-generated special-education plans (IEPs) for demographic
+            bias: generated 200 IEPs from 20 prompts varying gender,
+            race/ethnicity, grade level, and religion while holding disability
+            descriptions constant; applied adversarial prompt testing and
+            thematic and sentiment content analysis (87% inter-rater
+            reliability).
           </li>
           <li>
             <strong>Graduate Research Assistant</strong>, Learning and Teaching
-            Experiences Lab, Sheffield, UK (May - Jul 2023)
+            Experiences Lab, Sheffield, UK (Jan - July 2023)
             <br />
-            <em>Advisor:</em> Dr. Bina Ogbebor
+            <em>Advisors:</em> Dr. Bina Ogbebor, Dr. Ilya Yablokov
             <br />
-            Conducted semi-structured interviews with international students to
-            evaluate pedagogical experiences; used statistical analysis and
-            NVivo for qualitative coding of behavioral and motivational
-            patterns.
+            Conducted and analyzed 45 interviews in a mixed-methods study,
+            developing a framework of behavioral responses to misinformation
+            environments.
           </li>
           <li>
-            <strong>Graduate Research Project</strong>, Online Misinformation
-            and Self-Censorship in Post-Conflict Context (Jan - Sept 2023)
+            <strong>Research Fellow</strong>, HEDA/United Nations COVID-19 Social
+            Research Initiative, Nigeria (May - Sept 2020)
             <br />
-            <em>Advisor:</em> Dr. Ilya Yablokov
-            <br />
-            Conducted in-depth interviews with 45 journalists on human
-            behavioral factors in information security contexts; developed a
-            framework categorizing self-censorship into avoidance, conformity,
-            equilibrium, and veiled approaches.
+            Processed research data covering 400 communities in Python and
+            applied NLP/ML methods (BERT, SVM, Na&iuml;ve Bayes) to analyze
+            stakeholder communications and sentiment.
+          </li>
+        </ul>
+
+        <hr />
+
+        <h3>Research Methods &amp; Skills</h3>
+        <ul>
+          <li>
+            <strong>Computational Research &amp; Prototyping:</strong>{' '}
+            Instrumented web-based research platforms, behavioral data
+            collection, generative-model evaluation, ablation studies, NLP
+            classification (BERT, SVM, Na&iuml;ve Bayes), LLM-assisted data
+            annotation; PyTorch, Hugging Face, LLM APIs, React.
           </li>
           <li>
-            <strong>Research Fellow</strong>, HEDA/United Nations Covid-19
-            Social Research Initiative, Nigeria (May - Sept 2020)
+            <strong>Quantitative Research &amp; Statistical Analysis:</strong>{' '}
+            Experimental design, controlled and multi-stage experiments,
+            hypothesis testing, statistical inference, large-scale behavioral
+            data analysis, comparative evaluation, and benchmarking.
+          </li>
+          <li>
+            <strong>User Studies &amp; Measurement:</strong> End-to-end
+            mixed-methods research, survey design, user studies, usability
+            testing, behavioral log analysis, expert and peer evaluations, and
+            user experience measurement.
+          </li>
+          <li>
+            <strong>Programming &amp; Data Analytics:</strong> Python (Pandas,
+            NumPy, scikit-learn), R (dplyr), SQL; data cleaning, statistical
+            analysis, data visualization, and reproducible research (Git).
+          </li>
+          <li>
+            <strong>Qualitative &amp; Mixed-Methods Research:</strong>{' '}
+            Semi-structured interviews, qualitative coding, thematic analysis
+            (MAXQDA), and integration of quantitative and qualitative findings.
+          </li>
+          <li>
+            <strong>Research Expertise:</strong> Human&ndash;computer interaction,
+            human&ndash;AI interaction, generative AI, responsible AI and safety
+            evaluation, AI-supported creative work, usable security and privacy.
+          </li>
+        </ul>
+
+        <hr />
+
+        <h3>Awards &amp; Fellowships</h3>
+        <ul>
+          <li>
+            Fellow, United Nations 63rd Graduate Study Program, Geneva,
+            Switzerland (top 5% of 1,250 graduate students across 203
+            countries), 2025
+          </li>
+          <li>FASPE Design and Technology Fellow &mdash; Germany, Poland, 2025</li>
+          <li>Fritz Family Fellowship, USA, 2024</li>
+          <li>Emerging Leaders Award, Black in AI, USA, 2023</li>
+          <li>
+            Allan and Nesta Ferguson Trust Scholarship, $48,000 funding for
+            research study in AI and Journalism, 2022
+          </li>
+          <li>
+            U.S. Department of State, EducationUSA Opportunity Funds Award (top
+            1% of 7,500+ applicants), 2022
+          </li>
+          <li>
+            Best Graduating Student, Department of Computer Science, University
+            of Port Harcourt, Nigeria, 2020
+          </li>
+        </ul>
+
+        <hr />
+
+        <h3>Selected Talks</h3>
+        <ul>
+          <li>
+            Research Presentation and Spotlight, &ldquo;Generative Models in Art:
+            Artistic and Economic Value,&rdquo; Fritz Family Fellows Research
+            Showcase, Georgetown University, Washington, DC, 2026.
+          </li>
+          <li>
+            Invited Speaker and Facilitator, &ldquo;AI &amp; The Future of
+            Authorship, Ownership, and Copyright,&rdquo; Georgetown Day School
+            (Washington, DC), 2026.
+          </li>
+          <li>
+            Invited Speaker &amp; Workshop Leader, Diversity Day, National
+            Cathedral School (Washington, DC), 2026.
+          </li>
+          <li>
+            Research Exhibitor, &ldquo;Generative Models in Art,&rdquo; Center
+            for Democracy &amp; Technology (CDT) Tech Prom, The LINE DC,
+            Washington, DC, 2025.
+          </li>
+        </ul>
+
+        <hr />
+
+        <h3>Teaching &amp; Service</h3>
+        <ul>
+          <li>
+            <strong>Teaching Assistant</strong>, Human-Centered Computing,
+            Georgetown University (Fall 2026)
             <br />
-            Collaborated with a team of 10 stakeholders processing
-            heterogeneous data on welfare issues of doctors and care workers
-            across 400 communities in Southern Nigeria; used ML techniques
-            (Na&iuml;ve Bayes, BERT, SVM) for sentiment analysis and Power BI
-            dashboards to visualize fund flows.
+            Supported instruction in human-centered research methods (user
+            studies, interview and survey design, qualitative coding,
+            experimental design) and guided students in using AI tools
+            critically in their research.
+          </li>
+          <li>
+            <strong>Academic Reviewer</strong>, ACM Conference on Fairness,
+            Accountability, and Transparency (FAccT), 2026
+          </li>
+          <li>
+            <strong>Academic Reviewer</strong>, International Journal of
+            Critical Infrastructure Protection (Elsevier), 2026
           </li>
         </ul>
 
@@ -173,103 +365,6 @@ export default function CvPage() {
 
         <hr />
 
-        <h3>Publications and Presentations</h3>
-        <ul>
-          <li>
-            <strong>Obinna W., Barlage K., Alt F.</strong>. I See DNS People:
-            DNS Resolver Security, Through Operator Perspectives and
-            Practices.{' '}
-            <em>To appear at SOUPS 2026.</em>
-          </li>
-          <li>
-            <strong>Cretu A.M., Kireev K., Abdalla A., Obinna W., Meier R.,
-            Bargal S.A., et al.</strong>. Evaluating Concept Filtering Defenses
-            against Child Sexual Abuse Material Generation by Text-to-Image
-            Models.{' '}
-            <em>arXiv preprint arXiv:2512.05707, 2025.</em>
-          </li>
-          <li>
-            <strong>Obinna W., Wang J., Lima G., Garcia K., Girgic Hlaca N.,
-            Sangastiano T., Redmiles E.</strong>. What is the value of AI art:
-            Evidence from a juried art exhibition.{' '}
-            <em>ACM Creativity and Cognition.</em>
-          </li>
-          <li>
-            <strong>Wisdom K.O., Siyu Ming (2023)</strong>. User-generated
-            content (UGC) in the news and the impacts of Algorithms.{' '}
-            <em>
-              Digital Media Group, School of Journalism, Media and
-              Communications, University of Sheffield, United Kingdom
-            </em>
-            .
-          </li>
-          <li>
-            <strong>Wisdom K.O. (2023)</strong>. Analyzing the Impact of
-            Military Leadership on Data Management in Africa. <em>Medium</em>.{' '}
-            <a
-              href="https://medium.com/@wisdom_obinna/analyzing-the-impact-of-military-leadership-on-data-management-in-africa-b1e45901547a"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Link
-            </a>
-          </li>
-          <li>
-            <strong>Obinna, W. K., &amp; Udo, M. J. (2022)</strong>. Improving
-            online Real Estate Management System using data analytics.{' '}
-            <em>Journal of Emerging Technologies</em>, 2(2), 66-75.{' '}
-            <a
-              href="https://orcid.org/0000-0003-1940-8754"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              ORCID
-            </a>
-          </li>
-        </ul>
-
-        <h3>Invited Talks or Workshops</h3>
-        <ul>
-          <li>
-            Invited Workshop Organizer &amp; Facilitator, Georgetown Day School,
-            &ldquo;AI &amp; The Future of Authorship, Ownership, and
-            Copyright,&rdquo; Georgetown Day School (Washington, DC), 2026.
-          </li>
-          <li>
-            Invited Speaker &amp; Workshop Leader, Diversity Day, National
-            Cathedral School (Washington, DC), 2026.
-          </li>
-        </ul>
-
-        <hr />
-
-        <h3>Awards / Honors</h3>
-        <ul>
-          <li>
-            Fellow, United Nations 63rd Graduate Study Program, Geneva,
-            Switzerland (top 5% of 1,250 graduate students across 203
-            countries), 2025
-          </li>
-          <li>
-            Honorary Fellow, Fellowships at Auschwitz for the Study of
-            Professional Ethics &mdash; Germany, Poland, 2025
-          </li>
-          <li>Fritz Family Fellowship, USA, 2024</li>
-          <li>Emerging Leaders Award, Black in AI, USA, 2023</li>
-          <li>
-            Allan and Nesta Ferguson Trust Scholarship, University of Sheffield, United Kingdom.
-          </li>
-          <li>
-            EducationUSA Opportunity Funds Award, U.S. Department of State. 
-          </li>
-          <li>
-            Best Graduating Student, Department of Computer Science, University
-            of Port Harcourt, Nigeria, 2019 Class, 2020
-          </li>
-        </ul>
-
-        <hr />
-
         <h3>Community Service</h3>
         <ul>
           <li>
@@ -294,16 +389,6 @@ export default function CvPage() {
           </li>
         </ul>
 
-        <hr />
-
-        <h3>Teaching Experience</h3>
-        <ul>
-          <li>
-            <strong>Introduction to Human-Centered Computing</strong>,
-            Georgetown University &mdash; Teaching Assistant (2026.08 -
-            2026.12)
-          </li>
-        </ul>
       </section>
     </PageLayout>
   );

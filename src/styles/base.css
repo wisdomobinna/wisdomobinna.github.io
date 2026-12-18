@@ -306,3 +306,22 @@ strong {
   font-size: var(--type-size-1);
   margin-bottom: 0.5em;
 }
+
+/* CV page: give each entry room so the list reads as separate items. */
+.cv ul {
+  margin: 0 0 1.25rem;
+  padding-left: 0;
+  list-style: none;
+}
+
+.cv li {
+  margin-bottom: 0.9rem;
+}
+
+.cv h3 {
+  margin: 1.75rem 0 0.75rem;
+}
+
+.cv h4 {
+  margin: 1.25rem 0 0.5rem;
+}

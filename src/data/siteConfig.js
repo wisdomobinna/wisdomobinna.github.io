@@ -22,5 +22,15 @@ export const author = {
       icon: 'ai ai-google-scholar',
       url: 'https://scholar.google.co.uk/citations?hl=en&user=JH2WgtIAAAAJ',
     },
+    {
+      label: 'GitHub',
+      icon: 'fab fa-github',
+      url: 'https://github.com/wisdomobinna',
+    },
+    {
+      label: 'LinkedIn',
+      icon: 'fab fa-linkedin-in',
+      url: 'https://www.linkedin.com/in/wisdom-obinna/',
+    },
   ],
 };

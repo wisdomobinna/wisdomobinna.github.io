@@ -743,6 +743,24 @@ a:focus {
   font-weight: 600;
 }
 
+.pub-where {
+  margin: -4px 0 8px;
+  color: var(--text-light);
+  font-size: 13px;
+  font-style: italic;
+}
+
+.pub-status {
+  margin-left: 8px;
+  padding: 1px 7px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 11px;
+  font-style: normal;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
 .pub-links {
   margin-bottom: 8px;
   font-size: 14px;
@@ -1254,5 +1272,339 @@ body.dark-mode .theme-toggle .icon-sun {
   a[href^='http']::after {
     content: ' (' attr(href) ')';
     font-size: 0.85em;
+  }
+}
+
+/* ===================================
+   Clean pass, after the reference sites (Zhu, Kanchi, Sapkota, Armstrong):
+   one readable sans for text, the serif only for the name and section
+   headings, a flat page instead of boxed cards, a narrower reading column,
+   and venues as small tinted tags.
+   =================================== */
+:root {
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --body-bg: #ffffff;
+  --surface: #ffffff;
+  --text-color: #1b1b1f;
+  --text-muted: #3f4148;
+  --text-light: #6b6f78;
+  --border-color: #e3e5e8;
+  --link-color: #1f5596;
+  --link-hover: #163f70;
+  --tag-bg: #eef2f8;
+  --tag-text: #2d4a73;
+  --container-max-width: 1080px;
+}
+
+body.dark-mode {
+  --body-bg: #141416;
+  --surface: #141416;
+  --text-color: #e8e7e4;
+  --text-muted: #c9cacd;
+  --text-light: #9a9da3;
+  --border-color: #2c2e33;
+  --link-color: #8fb5ec;
+  --link-hover: #b4cdf2;
+  --tag-bg: #1f2733;
+  --tag-text: #b4c8e6;
+}
+
+body {
+  font-size: 16px;
+  line-height: 1.6;
+  font-optical-sizing: auto;
+  font-feature-settings: 'cv11' 1, 'ss03' 1;
+}
+
+/* Flat page: sections are separated by space and a heading rule, not boxes. */
+.section,
+.bio-section,
+.sidebar-content {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.sidebar-content::before {
+  display: none;
+}
+
+.section {
+  padding: 0;
+  margin-bottom: 56px;
+}
+
+.main-content {
+  max-width: 760px;
+}
+
+.section-title {
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.section-label {
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.sidebar .name {
+  font-size: 27px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Metadata in the text face, with even-width numbers so dates line up. */
+.item-date,
+.news-date,
+.review-venue,
+.pub-venue {
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+}
+
+.item-date {
+  flex-basis: 120px;
+  font-size: 14px;
+}
+
+/* Publications: sans titles at reading size, venue as a tinted tag. */
+.pub-entry {
+  padding: 16px 0;
+  margin: 0;
+}
+
+.pub-entry:hover {
+  transform: none;
+}
+
+.pub-venue {
+  flex-basis: 104px;
+  padding-top: 2px;
+}
+
+.pub-tag {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 4px;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.pub-title {
+  margin-bottom: 4px;
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.pub-authors {
+  margin-bottom: 2px;
+  font-size: 15px;
+}
+
+.pub-authors .me {
+  border-bottom: none;
+  padding-bottom: 0;
+  color: var(--text-color);
+  font-weight: 650;
+}
+
+.pub-where {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+.pub-links {
+  font-size: 14px;
+}
+
+.section-subtitle {
+  margin: 24px 0 4px;
+  font-size: 19px;
+}
+
+@media (max-width: 900px) {
+  .main-content {
+    max-width: none;
+  }
+
+  .pub-title {
+    font-size: 16.5px;
+  }
+}
+
+@media (max-width: 600px) {
+  .pub-venue {
+    flex-basis: auto;
+  }
+
+  .item-date {
+    flex-basis: auto;
+  }
+}
+
+/* ===================================
+   Calm pass: fewer lines, no motion on load, no jumping on hover.
+   The reference sites separate items with space rather than rules,
+   keep controls quiet, and let only colour change under the pointer.
+   =================================== */
+
+/* No entrance animation: the page is simply there. */
+.sidebar-content,
+.section,
+.bio-section {
+  animation: none;
+}
+
+/* Space instead of a rule between every row. */
+.pub-entry,
+.item-row,
+.review-item {
+  border-bottom: none;
+}
+
+.pub-entry {
+  padding: 14px 0;
+}
+
+.item-row {
+  padding: 10px 0;
+}
+
+.section-title {
+  color: var(--text-color);
+  border-bottom-color: var(--border-color);
+}
+
+/* Hover changes colour only; nothing slides or lifts. */
+.sidebar-nav a:hover,
+.sidebar .social-links a:hover,
+.sidebar .profile-photo img:hover,
+.theme-toggle:hover,
+.back-to-top:hover {
+  transform: none;
+}
+
+.sidebar .social-links a:hover {
+  background: none;
+}
+
+.sidebar .profile-photo img {
+  border: none;
+  box-shadow: none;
+  border-radius: 10px;
+}
+
+.sidebar .profile-photo img:hover {
+  box-shadow: none;
+}
+
+/* Sidebar: plain-case affiliation, no "Contents" label on wide screens. */
+.affiliation {
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.45;
+}
+
+.sidebar-nav {
+  border-top: none;
+  margin-top: 20px;
+  padding-top: 0;
+}
+
+.sidebar-nav a {
+  font-size: 15px;
+  padding: 5px 0 5px 14px;
+}
+
+@media (min-width: 901px) {
+  .sidebar-nav-toggle {
+    display: none;
+  }
+}
+
+/* Venue line upright and quiet; status as plain text, not a box. */
+.pub-where {
+  font-style: normal;
+  color: var(--text-light);
+}
+
+.pub-status {
+  margin-left: 6px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  font-size: inherit;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--tag-text);
+}
+
+.pub-status::before {
+  content: '· ';
+  font-weight: 400;
+  color: var(--text-light);
+}
+
+/* Quiet corner controls: no box, no shadow. */
+.theme-toggle,
+.back-to-top {
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  color: var(--text-light);
+  font-size: 16px;
+  border-radius: 50%;
+  transition: color 0.2s ease, background 0.2s ease, opacity 0.25s ease;
+}
+
+.theme-toggle:hover,
+.back-to-top:hover {
+  color: var(--text-color);
+  background: var(--tag-bg);
+  box-shadow: none;
+}
+
+body.dark-mode .back-to-top {
+  background: transparent;
+}
+
+/* Anchor jumps land with a little room above the heading. */
+.section {
+  scroll-margin-top: 24px;
+}
+
+/* Focus ring for keyboard users only, not on every click or tap. */
+a:focus:not(:focus-visible) {
+  outline: none;
+}
+
+::selection {
+  background: var(--tag-bg);
+  color: var(--text-color);
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (max-width: 600px) {
+  .pub-entry {
+    padding: 12px 0;
   }
 }

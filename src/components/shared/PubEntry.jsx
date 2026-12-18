@@ -1,4 +1,4 @@
-export default function PubEntry({ tag, title, authors, authorSelf, links = {}, aiArtLink }) {
+export default function PubEntry({ id, tag, title, authors, authorSelf, venue, status, links = {}, aiArtLink }) {
   const renderAuthors = () => {
     if (!authorSelf || !authors.includes(authorSelf)) return authors;
     const idx = authors.indexOf(authorSelf);
@@ -11,14 +11,22 @@ export default function PubEntry({ tag, title, authors, authorSelf, links = {}, 
     );
   };
 
-  const hasLinks = links.paper || links.url || links.pdf || links.poster;
+  const hasLinks = links.paper || links.url || links.pdf || links.code || links.poster;
 
   return (
-    <div className="pub-entry">
-      <div className="pub-venue">[{tag}]</div>
+    <div className="pub-entry" id={id}>
+      <div className="pub-venue">
+        <span className="pub-tag">{tag}</span>
+      </div>
       <div className="pub-details">
         <div className="pub-title">{title}</div>
         <div className="pub-authors">{renderAuthors()}</div>
+        {venue && (
+          <div className="pub-where">
+            {venue}
+            {status && <span className="pub-status">{status}</span>}
+          </div>
+        )}
         {(hasLinks || aiArtLink) && (
           <div className="pub-links">
             {links.paper && (
@@ -34,6 +42,11 @@ export default function PubEntry({ tag, title, authors, authorSelf, links = {}, 
             {links.pdf && (
               <a href={links.pdf} target="_blank" rel="noopener noreferrer">
                 PDF
+              </a>
+            )}
+            {links.code && (
+              <a href={links.code} target="_blank" rel="noopener noreferrer">
+                Code
               </a>
             )}
             {links.poster && (
