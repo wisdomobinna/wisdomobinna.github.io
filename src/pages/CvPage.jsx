@@ -58,7 +58,10 @@ export default function CvPage() {
             <strong>Obinna, W.</strong>, Wang, J., Lima, G., Duncan, C., Redmiles,
             E., Garcia, K., &amp; Sangastiano, T.-L. What Is the Value of AI Art?
             Evidence from a Juried Exhibition.{' '}
-            <em>ACM Conference on Creativity &amp; Cognition (C&amp;C), 2026.</em>
+            <em>ACM Conference on Creativity &amp; Cognition (C&amp;C), 2026.</em>{' '}
+            <a href="https://arxiv.org/abs/2611.10150" target="_blank" rel="noopener noreferrer">
+              arXiv
+            </a>
           </li>
           <li>
             Cre&#539;u, A.-M., Kireev, K., Abdalla, A., <strong>Obinna, W.</strong>,
@@ -80,11 +83,12 @@ export default function CvPage() {
           </li>
           <li>
             <strong>Obinna, W.</strong>, Mayahi, S., Kaplun, D. I., Mokryn, O.,
-            Malkin, N., &amp; Berger, H. User Experiences and Expectations with LLM Refusals.{' '}
+            Malkin, N., &amp; Berger, H.I. User Experiences and Expectations with LLM Refusals.{' '}
             <em>ACM Conference on Human Factors in Computing Systems (CHI 2027),
             to appear.</em>
           </li>
         </ul>
+        {/* Under review: hidden while FAccT review is anonymous.
         <h4>Under review</h4>
         <ul>
           <li>
@@ -104,6 +108,7 @@ export default function CvPage() {
             (FAccT 2027), under review.</em>
           </li>
         </ul>
+        */}
         <h4>Technical &amp; policy reports</h4>
         <ul>
           <li>

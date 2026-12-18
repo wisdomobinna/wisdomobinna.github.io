@@ -17,11 +17,9 @@ export default function HomePage() {
           <a href="https://elissaredmiles.com/" target="_blank" rel="noopener noreferrer">
             Elissa Redmiles
           </a>
-          .
-        </p>
-        <p>
-          I received my Bachelor&rsquo;s degree from the University of Port
-          Harcourt, and my Master&rsquo;s degree from the{' '}
+          .{' '}
+          Before my doctoral studies, I received a Bachelor&rsquo;s degree
+          from the University of Port Harcourt, and a Master&rsquo;s degree from the{' '}
           <a href="https://www.sheffield.ac.uk/" target="_blank" rel="noopener noreferrer">
             University of Sheffield
           </a>
