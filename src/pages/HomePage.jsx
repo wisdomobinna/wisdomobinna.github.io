@@ -62,9 +62,6 @@ export default function HomePage() {
 
           
         </ul> */}
-        <p className="bio-contact">
-          <strong>Email:</strong> wko7(at)georgetown(dot)edu
-        </p>
       </section>
 
       <section id="publications" className="section">
@@ -97,53 +94,29 @@ export default function HomePage() {
 
       <section id="research" className="section">
         <h2 className="section-title">Research Experience</h2>
-        <ItemRow date="2026">
-          <strong>Research Lead</strong>, User Experiences with LLM Refusals
-          &mdash; interviewed 32 users across 3 countries on how they experience
-          refusals from large vision-language models; found that political and
-          geographical context shaped what users expected models to refuse.
-          With Osnat Mokryn, Nathan Malkin, and Harel Berger.
-        </ItemRow>
-        <ItemRow date="2026">
-          <strong>Research Lead</strong>, DNS Resolver Security Practices
-          &mdash; interviewed 24 DNS security practitioners across 23
-          organizations in 14 countries; identified a perception-to-reality gap
-          in DNSSEC adoption and turned it into recommendations for tool
-          developers. With Harel Berger, Florian Alt, and Katharina Barlage.
-        </ItemRow>
-        <ItemRow date="2025">
-          <strong>Researcher</strong>, AI Safety Evaluation of Text-to-Image
-          Models &mdash; designed image evaluation pipelines and model
-          experiments testing concept-filtering defenses in Stable Diffusion;
-          benchmarked 20+ automated detection methods across CC3M and
-          LAION-Face. With Elissa Redmiles, Carmela Troncoso, Ana-Maria
-          Cre&#539;u, and Klim Kireev.
-        </ItemRow>
-        <ItemRow date="2025">
-          <strong>Student Researcher</strong>, Technology Impact Lab, Georgetown
-          Law &mdash; audited 200 AI-generated special-education plans for
-          demographic bias using adversarial prompt testing and thematic and
-          sentiment analysis (87% inter-rater reliability).
-        </ItemRow>
-        <ItemRow date="2024 - 2025">
+        <ItemRow date="2024 - now">
           <strong>Research Lead</strong>,{' '}
           <a href="https://aiart.georgetown.domains" target="_blank" rel="noopener noreferrer">
-            Generative Models in Art
-          </a>{' '}
-          &mdash; built an instrumented generative AI system capturing prompt
-          revisions, decision timestamps, and authorship signals, and ran a
-          multi-stage study with 110 peer and expert jurors. Advised by Elissa
-          Redmiles, Kristelia Garcia, and Toni-Lee Sangastiano.
+            Generative AI in Art
+          </a>
+          , Washington, DC. Advised by Prof. Elissa Redmiles, Prof. Kristelia
+          Garcia, and Prof. Toni-Lee Sangastiano.
+        </ItemRow>
+        <ItemRow date="2025">
+          <strong>Research Group Member</strong>, Center for AI and Digital
+          Policy, Washington, DC. Advised by Prof. Melodena Stephens.
+        </ItemRow>
+        <ItemRow date="2025">
+          <strong>Student Researcher</strong>, Technology Impact Lab,
+          Georgetown Law, Washington, DC.
         </ItemRow>
         <ItemRow date="2023">
-          <strong>Graduate Research Assistant</strong>, Learning and Teaching
-          Experiences Lab, University of Sheffield &mdash; 45 interviews in a
-          mixed-methods study of behavioral responses to misinformation.
+          <strong>Graduate Research Assistant</strong>, University of
+          Sheffield, UK. Advised by Bina Ogbebor and Ilya Yablokov.
         </ItemRow>
         <ItemRow date="2020">
           <strong>Research Fellow</strong>, HEDA/United Nations COVID-19 Social
-          Research Initiative, Nigeria &mdash; NLP/ML analysis (BERT, SVM,
-          Na&iuml;ve Bayes) of data covering 400 communities.
+          Research Initiative, Nigeria.
         </ItemRow>
       </section>
 
