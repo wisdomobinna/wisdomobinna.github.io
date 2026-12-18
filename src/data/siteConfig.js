@@ -2,18 +2,21 @@ export const siteConfig = {
   title: 'Wisdom Obinna',
   url: 'https://wisdomobinna.github.io',
   repository: 'wisdomobinna/wisdomobinna.github.io',
-  lastUpdated: '2026-10-24',
 };
 
 export const author = {
   name: 'Wisdom Obinna',
-  avatar: '/images/wisdom-sheffield.jpg',
-  role: 'Computer Science PhD student',
-  employer: 'Georgetown University',
+  avatar: '/images/profile.png',
+  bio: 'PhD Student<br>Georgetown University',
   location: 'Washington, DC',
+  employer: 'Georgetown University',
   email: 'wko7@georgetown.edu',
-  advisor: { name: 'Elissa Redmiles', url: 'https://elissaredmiles.com/' },
   links: [
+    {
+      label: 'Email',
+      icon: 'fas fa-fw fa-envelope',
+      url: 'mailto:wko7@georgetown.edu',
+    },
     {
       label: 'Google Scholar',
       icon: 'ai ai-google-scholar',
@@ -31,17 +34,3 @@ export const author = {
     },
   ],
 };
-
-// The name, glossed. Shown on the home page and in the footer.
-export const nameGloss = [
-  {
-    word: 'Obi',
-    meaning: 'heart',
-    note: 'also the front house of an Igbo home, where guests are received',
-  },
-  {
-    word: 'nna',
-    meaning: 'father',
-    note: 'together, Obinna: the father’s heart',
-  },
-];

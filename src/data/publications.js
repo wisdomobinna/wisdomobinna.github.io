@@ -1,30 +1,49 @@
+// Categories render in this order on the homepage. `showTitle` adds a subheading.
 export const publicationCategories = [
-  { key: 'conferences', title: 'Conference Papers' },
-  { key: 'manuscripts', title: 'Journal Articles' },
+  { key: 'conferences', title: 'Conference Papers', showTitle: false },
+  { key: 'review', title: 'Under Review', showTitle: true },
+  { key: 'reports', title: 'Technical & Policy Reports', showTitle: true },
+  { key: 'manuscripts', title: 'Journal Articles', showTitle: true },
 ];
 
-// `status` shows next to the venue (e.g. 'To appear'); `award` renders a badge;
-// `teaser` is an optional image shown beside the entry; `note` explains marks like *.
-// `bibtex` fields feed the generated citation in PubEntry.
+// Entries follow the CV. `venue` and `status` show under the authors.
 export const publications = [
+  {
+    id: 'llm-refusals',
+    tag: "CHI '27",
+    title: 'User Experiences and Expectations with LLM Refusals',
+    category: 'conferences',
+    date: '2027-01-01',
+    authors: 'W. Obinna, S. Mayahi, D.I. Kaplun, O. Mokryn, N. Malkin, and H. Berger',
+    authorSelf: 'W. Obinna',
+    venue: 'ACM Conference on Human Factors in Computing Systems (CHI) 2027',
+    status: 'To appear',
+    links: {},
+  },
+  {
+    id: 'ai-art-value',
+    tag: "C&C '26",
+    title: 'What Is the Value of AI Art? Evidence from a Juried Exhibition',
+    category: 'conferences',
+    date: '2026-06-01',
+    authors:
+      'W. Obinna, J. Wang, G. Lima, C. Duncan, E. Redmiles, K. Garcia, and T.-L. Sangastiano',
+    authorSelf: 'W. Obinna',
+    venue: 'ACM Conference on Creativity & Cognition (C&C) 2026',
+    links: {},
+    aiArtLink: 'https://aiart.georgetown.domains',
+  },
   {
     id: 'dns-resolver',
     tag: "SOUPS '26",
     title:
       'I See DNS People: DNS Resolver Security, Through Operator Perspectives and Practices',
     category: 'conferences',
-    year: 2026,
-    authors: 'W. Obinna, K. Barlage, and F. Alt',
+    date: '2026-01-01',
+    authors: 'W. Obinna, K. Barlage, F. Alt, and H.I. Berger',
     authorSelf: 'W. Obinna',
-    venue: 'Symposium On Usable Privacy and Security (SOUPS) 2026',
-    thread: 'security',
-    links: {},
-    bibtex: {
-      type: 'inproceedings',
-      key: 'obinna2026dns',
-      author: 'Obinna, Wisdom and Barlage, K. and Alt, F.',
-      booktitle: 'Symposium On Usable Privacy and Security (SOUPS)',
-    },
+    venue: 'Twenty-Second Symposium on Usable Privacy and Security (SOUPS) 2026, pp. 275–292',
+    links: { paper: 'https://www.usenix.org/conference/soups2026/presentation/obinna' },
   },
   {
     id: 'csam-filtering',
@@ -32,77 +51,78 @@ export const publications = [
     title:
       'Evaluating Concept Filtering Defenses against Child Sexual Abuse Material Generation by Text-to-Image Models',
     category: 'conferences',
-    year: 2026,
+    date: '2025-12-09',
     authors:
-      'A.M. Cre\u021bu, K. Kireev*, A. Abdalla*, W. Obinna*, R. Meier, S.A. Bargal, E.M. Redmiles, and C. Troncoso',
-    authorSelf: 'W. Obinna*',
-    note: '* Equal contribution',
-    venue: 'IEEE Symposium on Security and Privacy 2026',
-    thread: 'safety',
-    teaser: {
-      src: '/images/papers/csam-filtering.jpg',
-      alt: 'First page of the paper, showing its title, authors and abstract',
-    },
+      'A.M. Creţu, K. Kireev, A. Abdalla, W. Obinna, R. Meier, S.A. Bargal, E.M. Redmiles, and C. Troncoso',
+    authorSelf: 'W. Obinna',
+    venue: 'IEEE Symposium on Security and Privacy (S&P) 2026, pp. 290–309',
     links: {
       paper: 'https://arxiv.org/abs/2512.05707',
-      pdf: 'https://arxiv.org/pdf/2512.05707',
       code: 'https://github.com/spring-epfl/t2i-child-filtering',
     },
-    bibtex: {
-      type: 'inproceedings',
-      key: 'cretu2026concept',
-      author:
-        'Cre{\\c{t}}u, Ana-Maria and Kireev, Klim and Abdalla, Amro and Obinna, Wisdom and Meier, Raphael and Bargal, Sarah Adel and Redmiles, Elissa M. and Troncoso, Carmela',
-      booktitle: 'IEEE Symposium on Security and Privacy (S\\&P)',
-      eprint: '2512.05707',
-      archivePrefix: 'arXiv',
+  },
+  {
+    id: 'ai-label',
+    tag: "FAccT '27",
+    title:
+      'What an AI Label Leaves Out: How Disclosure of Human Contribution Shapes Perceived Value of AI Art',
+    category: 'review',
+    date: '2026-12-01',
+    authors: 'W. Obinna, G. Lima, H. Wang, K. Garcia, T.-L. Sangastiano, and E. Redmiles',
+    authorSelf: 'W. Obinna',
+    venue: 'ACM Conference on Fairness, Accountability, and Transparency (FAccT) 2027',
+    status: 'Under review',
+    links: {},
+  },
+  {
+    id: 'nude-data',
+    tag: "FAccT '27",
+    title:
+      '“We Tried Our Best to Hide Any Privacy Problems”: Navigating the Challenges of Using Nude Data in Research',
+    category: 'review',
+    date: '2026-12-01',
+    authors: 'P. Cintaqia, W. Obinna, D. Kumar, L. Qin, and A. McDonald',
+    authorSelf: 'W. Obinna',
+    venue: 'ACM Conference on Fairness, Accountability, and Transparency (FAccT) 2027',
+    status: 'Under review',
+    links: {},
+  },
+  {
+    id: 'colorado-edtech',
+    tag: 'Report',
+    title: 'From Chalkboards to Algorithms: EdTech Readiness for the Colorado AI Act',
+    category: 'reports',
+    date: '2025-05-01',
+    authors: 'H. Smith, W. Obinna, B. Reineking, K. Mian, and J. Jamous',
+    authorSelf: 'W. Obinna',
+    venue: 'Technology Impact Lab, Institute for Technology Law & Policy, Georgetown Law, May 2025',
+    links: {
+      pdf: 'https://www.law.georgetown.edu/tech-institute/wp-content/uploads/sites/42/2025/08/AI-in-Colorado-EdTech-Full-Report.pdf',
     },
   },
-  // {
-  //   id: 'ai-art-value',
-  //   tag: "C&C '26",
-  //   title: 'What is the value of AI art: Evidence from a juried art exhibition',
-  //   category: 'conferences',
-  //   year: 2026,
-  //   authors:
-  //     'W. Obinna, J. Wang, G. Lima, K. Garcia, N. Girgic Hlaca, T. Sangastiano, and E. Redmiles',
-  //   authorSelf: 'W. Obinna',
-  //   venue: 'ACM Conference on Creativity & Cognition 2026',
-  //   thread: 'creativity',
-  //   links: {},
-  //   aiArtLink:
-  //     'https://tes.georgetown.edu/announcements/prof-elissa-redmiles-co-organizes-juried-ai-art-competition-with-georgetown-art-computer-science-law/',
-  // },
+  {
+    id: 'faspe-code-power',
+    tag: 'Essay',
+    title: 'Code, Power, and Responsibility',
+    category: 'reports',
+    date: '2025-06-01',
+    authors: 'W. Obinna',
+    authorSelf: 'W. Obinna',
+    venue: 'FASPE 2025 Journal, Fellowships at Auschwitz for the Study of Professional Ethics',
+    links: { url: 'https://www.faspe-ethics.org/2025-journal-wisdom-obinna/' },
+  },
   {
     id: 'analytics',
-    tag: "JET '22",
+    tag: 'JET \'22',
     title:
       'Improving online Real Estate Management System using data analytics',
     category: 'manuscripts',
-    year: 2022,
+    date: '2022-06-03',
     authors: 'W.K. Obinna and M.J. Udo',
     authorSelf: 'W.K. Obinna',
     venue: 'Journal of Emerging Technologies 2 (2), 66-75, 2022',
     links: {
       pdf: 'https://drive.google.com/file/d/1J9UXtta8jEiagjP8W7I_LUH9DXepDtkU/view?usp=sharing',
     },
-    bibtex: {
-      type: 'article',
-      key: 'obinna2022improving',
-      author: 'Obinna, Wisdom K. and Udo, M.J.',
-      journal: 'Journal of Emerging Technologies',
-      volume: '2',
-      number: '2',
-      pages: '66--75',
-    },
   },
 ];
-
-export function toBibtex(pub) {
-  const { type, key, ...fields } = pub.bibtex;
-  const entries = { title: `{${pub.title}}`, ...fields, year: String(pub.year) };
-  const body = Object.entries(entries)
-    .map(([k, v]) => `  ${k} = {${v}}`)
-    .join(',\n');
-  return `@${type}{${key},\n${body}\n}`;
-}
