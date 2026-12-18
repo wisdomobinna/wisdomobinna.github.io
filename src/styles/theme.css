@@ -1625,3 +1625,63 @@ button {
 .sidebar .name {
   margin-bottom: 10px;
 }
+
+/* ===================================
+   Phones and tablets
+   =================================== */
+@media (max-width: 900px) {
+  /* Stacked layout: the tag and date sit above their item,
+     so they must not keep the fixed width of the side column as height. */
+  .pub-venue,
+  .item-date {
+    flex-basis: auto;
+  }
+
+  .pub-entry,
+  .item-row {
+    gap: 6px;
+  }
+
+  /* Opened contents menu: centred items with room for a thumb. */
+  .sidebar-nav a {
+    padding: 8px 12px;
+    font-size: 15px;
+  }
+
+  .sidebar-nav-toggle {
+    padding: 10px 0;
+  }
+
+  /* Icons and links large enough to tap (about 40px). */
+  .sidebar .social-links {
+    gap: 4px;
+  }
+
+  .sidebar .social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    min-height: 40px;
+  }
+
+  .pub-links a {
+    display: inline-block;
+    padding: 6px 0;
+    margin-right: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    margin-bottom: 44px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .pub-title {
+    font-size: 16.5px;
+  }
+}

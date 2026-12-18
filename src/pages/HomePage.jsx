@@ -17,8 +17,10 @@ export default function HomePage() {
           <a href="https://elissaredmiles.com/" target="_blank" rel="noopener noreferrer">
             Elissa Redmiles
           </a>
-          .{' '}
-          Before my doctoral studies, I received a Bachelor&rsquo;s degree
+          . My research interests are broadly in the areas of safety and
+          security. I use computational, economic, and social science methods
+          to understand and model users&rsquo; decision-making processes. Before my
+          doctoral studies, I received a Bachelor&rsquo;s degree
           from the University of Port Harcourt, and a Master&rsquo;s degree from the{' '}
           <a href="https://www.sheffield.ac.uk/" target="_blank" rel="noopener noreferrer">
             University of Sheffield
