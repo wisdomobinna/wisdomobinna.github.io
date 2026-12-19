@@ -30,6 +30,7 @@ export const publications = [
       'W. Obinna, J. Wang, G. Lima, C. Duncan, E. Redmiles, K. Garcia, and T.-L. Sangastiano',
     authorSelf: 'W. Obinna',
     venue: 'ACM Conference on Creativity & Cognition (C&C) 2026',
+    status: 'Accepted',
     links: { paper: 'https://arxiv.org/abs/2611.10150' },
     aiArtLink: 'https://aiart.georgetown.domains',
   },
