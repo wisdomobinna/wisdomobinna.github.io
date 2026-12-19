@@ -108,13 +108,10 @@ export default function HomePage() {
           <strong>Research Group Member</strong>, Center for AI and Digital
           Policy, Washington, DC. Advised by Prof. Melodena Stephens.
         </ItemRow>
-        <ItemRow date="2025">
-          <strong>Student Researcher</strong>, Technology Impact Lab,
-          Georgetown Law, Washington, DC.
-        </ItemRow>
         <ItemRow date="2023">
           <strong>Graduate Research Assistant</strong>, University of
-          Sheffield, UK. Advised by Bina Ogbebor and Ilya Yablokov.
+          Sheffield, UK. Advised by Dr. Bina Ogbebor and Dr. Ilya
+          Yablokov.
         </ItemRow>
         <ItemRow date="2020">
           <strong>Research Fellow</strong>, HEDA/United Nations COVID-19 Social
