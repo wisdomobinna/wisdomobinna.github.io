@@ -70,8 +70,8 @@ export default function CvPage() {
             Generation by Text-to-Image Models.{' '}
             <em>IEEE Symposium on Security and Privacy (S&amp;P), 2026</em>, pp.
             290&ndash;309.{' '}
-            <a href="https://arxiv.org/abs/2512.05707" target="_blank" rel="noopener noreferrer">
-              arXiv
+            <a href="https://ieeexplore.ieee.org/abstract/document/11573560" target="_blank" rel="noopener noreferrer">
+              Paper
             </a>
           </li>
           <li>
@@ -83,7 +83,7 @@ export default function CvPage() {
           </li>
           <li>
             <strong>Obinna, W.</strong>, Mayahi, S., Kaplun, D. I., Mokryn, O.,
-            Malkin, N., &amp; Berger, H.I. User Experiences and Expectations with LLM Refusals.{' '}
+            Malkin, N., &amp; Berger, H.I. User Experiences, Mental Models and Governance Expectations for AI Chatbot Refusals.{' '}
             <em>ACM Conference on Human Factors in Computing Systems (CHI 2027),
             to appear.</em>
           </li>
