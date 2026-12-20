@@ -109,7 +109,7 @@ export default function HomePage() {
           Policy, Washington, DC. Advised by Prof. Melodena Stephens.
         </ItemRow>
         <ItemRow date="2023">
-          <strong>Graduate Research Assistant</strong>, University of
+          <strong>Research Assistant</strong>, University of
           Sheffield, UK. Advised by Dr. Bina Ogbebor and Dr. Ilya
           Yablokov.
         </ItemRow>

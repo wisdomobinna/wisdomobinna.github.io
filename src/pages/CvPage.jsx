@@ -55,8 +55,8 @@ export default function CvPage() {
         <h4>Peer reviewed</h4>
         <ul>
           <li>
-            <strong>Obinna, W.</strong>, Wang, J., Lima, G., Duncan, C., Redmiles,
-            E., Garcia, K., &amp; Sangastiano, T.-L. What Is the Value of AI Art?
+            <strong>Obinna, W.</strong>, Wang, J., Lima, G., Duncan, C., Garcia,
+            K., Sangastiano, T.-L., &amp; Redmiles, E. What Is the Value of AI Art?
             Evidence from a Juried Exhibition.{' '}
             <em>ACM Conference on Creativity &amp; Cognition (C&amp;C), 2026.</em>{' '}
             <a href="https://arxiv.org/abs/2611.10150" target="_blank" rel="noopener noreferrer">
@@ -211,7 +211,7 @@ export default function CvPage() {
             reliability).
           </li>
           <li>
-            <strong>Graduate Research Assistant</strong>, University of Sheffield, UK (Jan - July 2023)
+            <strong>Research Assistant</strong>, University of Sheffield, UK (Jan - July 2023)
             <br />
             <em>Advisors:</em> Dr. Bina Ogbebor, Dr. Ilya Yablokov
             <br />
