@@ -11,7 +11,7 @@ export const publications = [
   {
     id: 'llm-refusals',
     tag: "CHI '27",
-    title: 'User Experiences and Expectations with LLM Refusals',
+    title: 'User Experiences, Mental Models and Governance Expectations for AI Chatbot Refusals',
     category: 'conferences',
     date: '2027-01-01',
     authors: 'W. Obinna, S. Mayahi, D.I. Kaplun, O. Mokryn, N. Malkin, and H.I. Berger',
@@ -58,7 +58,7 @@ export const publications = [
     authorSelf: 'W. Obinna',
     venue: 'IEEE Symposium on Security and Privacy (S&P) 2026, pp. 290–309',
     links: {
-      paper: 'https://arxiv.org/abs/2512.05707',
+      paper: 'https://ieeexplore.ieee.org/abstract/document/11573560',
       code: 'https://github.com/spring-epfl/t2i-child-filtering',
     },
   },
