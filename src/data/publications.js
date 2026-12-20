@@ -27,7 +27,7 @@ export const publications = [
     category: 'conferences',
     date: '2026-06-01',
     authors:
-      'W. Obinna, J. Wang, G. Lima, C. Duncan, E. Redmiles, K. Garcia, and T.-L. Sangastiano',
+      'W. Obinna, J. Wang, G. Lima, C. Duncan, K. Garcia, T.-L. Sangastiano, and E. Redmiles',
     authorSelf: 'W. Obinna',
     venue: 'ACM Conference on Creativity & Cognition (C&C) 2026',
     status: 'Accepted',
